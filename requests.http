@@ -1,0 +1,26 @@
+### Create
+POST http://localhost:8080/api/v1/products
+Content-Type: application/json
+
+{"name": "Notebook"}
+
+### Find
+GET http://localhost:8080/api/v1/products/1
+
+### Update
+PUT http://localhost:8080/api/v1/products/1
+Content-Type: application/json
+
+{"id": 1, "name": "Pencil"}
+
+### Find after update
+GET http://localhost:8080/api/v1/products/1
+
+### List
+GET http://localhost:8080/api/v1/products
+
+### Delete
+DELETE http://localhost:8080/api/v1/products/1
+
+### Find after delete (404)
+GET http://localhost:8080/api/v1/products/1
